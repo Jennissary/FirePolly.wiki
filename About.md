@@ -15,3 +15,4 @@ Recordings of available voices are on the main page of this repository. Select a
 * A "Bad tone" alert sound file.
 * A "Read me" text file, in plain text and HTML, with setup instructions.
 * "About this setup" file (this file), in plain text and HTML.
+Special thanks to Sightless Kombat and Stirlock for helping test and write this setup!
